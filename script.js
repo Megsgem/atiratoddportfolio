@@ -16,6 +16,11 @@ if (darkMode == true) {
         document.getElementById('h4').classList.toggle('dark_mode_h4');
     }*/
 
+    var captions = document.getElementsByName('caption');
+    for (var c = 0; c < captions.length; c++) {
+            captions[c].className += ' dark_mode_text';
+    }
+
     if (document.getElementById('filter_button') != null) {
         document.getElementById('filter_button').classList.toggle('dark_mode');
     }
@@ -53,6 +58,21 @@ if (darkMode == true) {
     var dark_mode_button_icon = document.getElementById('dark_mode_icon');
     if (dark_mode_button_icon instanceof HTMLImageElement) {
         dark_mode_button_icon.src = "images/sun_icon_2.png";
+    }
+
+    var flag_icon = document.getElementById('flag');
+    if (flag_icon instanceof HTMLImageElement) {
+        flag_icon.src = "images/homepage/flag_icon_dark.png";
+    }
+
+    var trophy_icon = document.getElementById('trophy');
+    if (trophy_icon instanceof HTMLImageElement) {
+        trophy_icon.src = "images/homepage/trophy_dark_mode.png";
+    }
+
+    var jar_icon = document.getElementById('jam');
+    if (jar_icon instanceof HTMLImageElement) {
+        jar_icon.src = "images/homepage/jam_icon_dark.png";
     }
 
     var h5 = document.getElementsByTagName('h5');
@@ -263,6 +283,17 @@ function toggleDarkMode() {
     }
     document.getElementById('title').classList.toggle('dark_mode_title');
 
+    var captions = document.getElementsByName('caption');
+    for (var c = 0; c < captions.length; c++) {
+        if (darkMode == false) {
+            captions[c].className += ' dark_mode_text';
+        }
+        else {
+            var classArr = captions[c].className.split(' ');
+            captions[c].className = classArr[0];
+        }
+    }
+
     var h4 = document.getElementsByTagName('h4');
     for (var w = 0; w < h4.length; w++) {
         if (darkMode == false) {
@@ -326,6 +357,36 @@ function toggleDarkMode() {
         }
         else {
             dark_mode_button_icon.src = "images/moon_icon.png";
+        }
+    }
+
+    var flag_icon = document.getElementById('flag');
+    if (flag_icon instanceof HTMLImageElement) {
+        if (darkMode == false) {
+            flag_icon.src = "images/homepage/flag_icon_dark.png";
+        }
+        else {
+            flag_icon.src = "images/homepage/flag_icon.png";
+        }
+    }
+
+    var trophy_icon = document.getElementById('trophy');
+    if (trophy_icon instanceof HTMLImageElement) {
+        if (darkMode == false) {
+            trophy_icon.src = "images/homepage/trophy_dark_mode.png";
+        }
+        else {
+            trophy_icon.src = "images/homepage/trophy icon.png";
+        }
+    }
+
+    var jar_icon = document.getElementById('jam');
+    if (jar_icon instanceof HTMLImageElement) {
+        if (darkMode == false) {
+            jar_icon.src = "images/homepage/jam_icon_dark.png";
+        }
+        else {
+            jar_icon.src = "images/homepage/jam_icon.png";
         }
     }
 

@@ -11,7 +11,7 @@ h1{
 }
 
 .dark_mode_title{
-  color:#6e13b9;
+  color:#6521C4;
 }
 
 h2{
@@ -126,6 +126,10 @@ p{
 
 .dark_mode_caption{
   color:rgb(168, 96, 235);
+}
+
+.dark_mode_homepage_caption{
+  color:rgb(150, 80, 230);
 }
 
 .dark_mode_text{

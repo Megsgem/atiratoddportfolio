@@ -18,7 +18,7 @@ if (darkMode == true) {
 
     var captions = document.getElementsByName('caption');
     for (var c = 0; c < captions.length; c++) {
-            captions[c].className += ' dark_mode_text';
+            captions[c].className += ' dark_mode_homepage_caption';
     }
 
     if (document.getElementById('filter_button') != null) {
@@ -50,8 +50,8 @@ if (darkMode == true) {
     var linkedin_icon = document.getElementById('linkedin');
     if (github_icon != null && linkedin_icon != null) {
         if (github_icon instanceof HTMLImageElement && linkedin_icon instanceof HTMLImageElement) {
-            github_icon.src = "images/homepage/github_icon.png";
-            linkedin_icon.src = "images/homepage/linkedin_icon.png";
+            github_icon.src = "images/homepage/github_icon_3.png";
+            linkedin_icon.src = "images/homepage/linkedin_icon_3.png";
         }
     }
 
@@ -286,7 +286,7 @@ function toggleDarkMode() {
     var captions = document.getElementsByName('caption');
     for (var c = 0; c < captions.length; c++) {
         if (darkMode == false) {
-            captions[c].className += ' dark_mode_text';
+            captions[c].className += ' dark_mode_homepage_caption';
         }
         else {
             var classArr = captions[c].className.split(' ');
@@ -340,8 +340,8 @@ function toggleDarkMode() {
     if (github_icon != null && linkedin_icon != null) {
         if (github_icon instanceof HTMLImageElement && linkedin_icon instanceof HTMLImageElement) {
             if (darkMode == false) {
-                github_icon.src = "images/homepage/github_icon.png";
-                linkedin_icon.src = "images/homepage/linkedin_icon.png";
+                github_icon.src = "images/homepage/github_icon_3.png";
+                linkedin_icon.src = "images/homepage/linkedin_icon_3.png";
             }
             else {
                 github_icon.src = "images/homepage/github logo.png";
